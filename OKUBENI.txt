@@ -1,0 +1,170 @@
+POKÉMON BLACK TÜRKÇE YAMA v0.3.2 (beta)
+Nintendo DS, Pokémon Black Version (ABD/Avrupa)
+
+Bu paket yalnız yama dosyalarını içerir, oyunun kendisini (ROM) içermez.
+Yamayı kendi Pokémon Black kopyanıza uygulamanız gerekir.
+
+------------------------------------------------------------
+GEREKEN ROM
+------------------------------------------------------------
+Pokemon - Black Version (USA, Europe) (NDSi Enhanced)
+Oyun kodu: IRBO
+Boyut: 268.435.456 bayt (256 MB)
+SHA-1: 26ad0b9967aa279c4a266ee69f52b9b2332399a5
+
+Japon, Fransız, Alman, İtalyan, İspanyol ve Kore baskılarına,
+Pokémon White'a ve önceden değiştirilmiş kopyalara uygulanmaz.
+
+------------------------------------------------------------
+İKİ SÜRÜM
+------------------------------------------------------------
+Pokemon Black TR v0.3.2.xdelta
+    Tam Türkçe. Hareket adları da Türkçe (Toslama, Kuyruk Sallama...).
+
+Pokemon Black TR v0.3.2 (hareket EN).xdelta
+    Her şey Türkçe, yalnız hareket adları İngilizce kalır
+    (Tackle, Tail Whip...). İnternetteki rehberleri ve hareket
+    listelerini kullanmak isteyenler için.
+
+İkisinden birini seçin; ikisi aynı oyuna birlikte uygulanmaz.
+
+------------------------------------------------------------
+NASIL UYGULANIR (ilk kurulum, temiz ROM'a)
+------------------------------------------------------------
+Tarayıcıdan (program kurmadan): https://tetsu859.com/pokemon-black/
+sayfasında Ayrıntılar > Tarayıcıda yamala. Önce sürümü seçin (tam
+Türkçe ya da hareket adları EN), sonra kendi ROM'unuzu. ROM
+cihazınızdan çıkmaz, yama tarayıcının içinde uygulanır. Tarayıcıda
+yalnız temiz ROM'a tam yama uygulanır; güncelleme yamaları için
+aşağıdaki araçları kullanın. Telefonda bu büyüklükte (256 MB) bir
+oyunda bellek yetmeyebilir.
+
+Windows: Delta Patcher. Android: UniPatcher.
+
+Linux / macOS (xdelta3):
+xdelta3 -d -s "Pokemon - Black Version (USA, Europe) (NDSi Enhanced).nds" "Pokemon Black TR v0.3.2.xdelta" "Pokemon Black (TR).nds"
+
+Yamalı ROM'un SHA-1 değeri:
+Tam Türkçe:        f833cc10ed60bcd39200d81b6d82f391625a2dd5
+Hareket adları EN: d47dbe85657757ffe7a4023038650eec401c9c08
+
+------------------------------------------------------------
+GÜNCELLEME (v0.3.1'den v0.3.2'ye)
+------------------------------------------------------------
+v0.3.1'i zaten kurduysanız temiz ROM'a dönmeniz gerekmez. Küçük
+güncelleme yamasını v0.3.1 ROM'unuza uygulayın:
+
+  Pokemon Black TR v0.3.1 - v0.3.2 (güncelleme).xdelta
+      v0.3.1 tam Türkçe ROM'a uygulanır
+      (v0.3.1 SHA-1: c9628cdec2e67ce040d2bd8c2639c6092cf5dcdd)
+
+  Pokemon Black TR v0.3.1 - v0.3.2 (güncelleme, hareket EN).xdelta
+      v0.3.1 hareket EN ROM'una uygulanır
+      (v0.3.1 SHA-1: 7ccff771560254ae5e34680b7fbcc7113e104e24)
+
+v0.3 ya da daha eski bir sürümünüz varsa temiz ROM'a tam yamayı
+uygulayın.
+
+Hangi dosyanın hangisi olduğu adında yazar: "(güncelleme)" olanlar
+yalnız bir önceki Türkçe sürüme, adında "güncelleme" olmayanlar
+yalnız temiz (İngilizce) ROM'a uygulanır.
+
+- Bir yama yanlış ROM'a uygulanırsa (güncelleme yaması temiz ROM'a
+  ya da öbür sürüme, tam yama Türkçe ROM'a) xdelta3 "checksum
+  mismatch" hatası verir. Hata verse bile yarım, bozuk bir ROM
+  dosyası bırakabilir.
+- Yamalayıcı hata verdiyse çıkan dosyayı SİLİN, kullanmayın. Doğru
+  çıktının SHA-1 değeri yukarıda ("Yamalı ROM'un SHA-1 değeri");
+  emin olmak için yamalı ROM'un SHA-1'ini onunla karşılaştırın.
+- Elinizdeki ROM'un sürümünden emin değilseniz temiz ROM'a tam
+  yamayı uygulayın.
+- Güncellemeden ÖNCE oyunun içinden kaydedin (menüde KAYDET).
+- Oyun kaydı (.sav) yeni ROM'da çalışır. Emülatörün kaydı ROM'un
+  adına bağlı tuttuğu için yeni ROM'a eskisiyle aynı adı verin ya da
+  .sav dosyasını yeni ROM'un adıyla kopyalayın.
+- Emülatörün durum kayıtları (savestate; melonDS'te .ml1-.ml8)
+  yeni sürüme TAŞINMAZ: oyun metnin yerini
+  bellekte tuttuğu için eski durum kaydı yeni ROM'da donar ya da
+  konuşmalar ilerlemez. Oyun içi kayıttan devam edin.
+
+------------------------------------------------------------
+v0.3.2'DE NE DEĞİŞTİ
+------------------------------------------------------------
+Yalnız metin düzeltmeleri; grafikler, yazı tipi ve klavye v0.3.1
+ile aynı.
+- Kalite denetiminin v0.3.1'de bulduğu çeviri hataları (eşya
+  açıklamaları ve konuşmalar)
+- Yazım taraması: 57 dosyada 324 metin girişinde yazım ve noktalama
+  düzeltmesi; Colosseum her yerde Kolezyum
+- İkinci yazım taraması: 67 dosyada 164 metin girişi daha düzeltildi
+- Kaydırmalı konuşmalarda ekranda hiç görünmeyen satırlar ve
+  oyuncunun adından sonra gelen soru ekleri düzeltildi
+- Konuşma kutusundan taşan satırlar düzeltildi; aynı düğme ve
+  terimlerin farklı yerlerde farklı çevrilmesi giderildi
+  (ör. İNCELE, İPTAL, Tipi)
+- Hareket adları EN sürümü: konuşmalarda Türkçe kalan 17 hareket
+  adı da İngilizce yapıldı
+
+------------------------------------------------------------
+NASIL OYNANIR
+------------------------------------------------------------
+Nerede denendi:
+- melonDS (DS modu): denendi, çalışıyor.
+- Gerçek DSi, TWiLight Menu++ ile SD karttan: denendi, çalışıyor
+  (v0.3.2). TWiLight'ın oyunu DS modunda mı DSi modunda mı açtığı
+  bilinmiyor.
+- DeSmuME, flaş kart, 3DS ve melonDS'in DSi konsol ayarı:
+  denenmedi.
+
+Yama, ROM başlığındaki DSi özet tablolarıyla (imza) artık
+uyuşmuyor. Bunu denetleyen bir ortamda açılıp açılmadığı
+denenmedi; bir sorun görürseniz bize bildirin.
+
+------------------------------------------------------------
+NELER ÇEVRİLDİ
+------------------------------------------------------------
+- Bütün konuşmalar, menüler, savaş yazıları, eşya, hareket ve
+  yetenek adları ve açıklamaları, Pokédex açıklamaları, yer adları
+  (27.431 metin girişinin hepsi)
+- Pokédex'te kilo ve boy metrik (kg, m); tarihler gün.ay.yıl
+- Yazılı grafikler: savaş düğmeleri (SAVAŞ!, ÇANTA, KAÇ, DEĞİŞ),
+  tip ve durum rozetleri, özet sayfası başlıkları, başlık ekranında
+  START'A BAS, C-Gear şeridi (ÇEVRİM İÇİ, KABLOSUZ), seviye simgesi
+  (Sv.)
+- Yazı tiplerine Ğ ğ İ ı eklendi; ad girme klavyesinde Ç Ğ İ Ö Ş Ü
+  ç ğ ı ö ş ü tuşları var
+
+Bilerek İngilizce bırakılanlar: Pokémon tür adları (Tepig, Snivy...),
+eğitmen kişi adları, "PKMN Trainer" sınıf etiketi, Xtransceiver.
+
+------------------------------------------------------------
+NASIL TEST EDİLDİ
+------------------------------------------------------------
+melonDS'te (DS modu) yeni oyunla: açılış, ad girme, başlangıç
+Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası,
+2. Yol ve Striaton Şehri'ne kadar; menü, çanta, Pokémon özeti,
+Pokédex, PC, kayıt ekranları. v0.3.1 iki ROM'da ayrıca: parti
+ekranı, Pokédex, kayıt ekranı, 1. Yol'daki yakalama gösterisi.
+
+Striaton Şehri'nden sonrası (Striaton Salonu ve sonraki bütün
+şehirler, ilk rozetten sonraki hikâye) oyunda görülmedi. Metin
+oradaki her konuşma için çevrildi ve denetlendi, ama ekranda
+taşma ya da kesilme olup olmadığı bilinmiyor. Gördüğünüz sorunu
+ekran görüntüsüyle bildirin.
+
+------------------------------------------------------------
+BİLİNEN EKSİKLER
+------------------------------------------------------------
+- Mevsim ekranı (Winter, Spring...) İngilizce.
+- Jenerik sonundaki THE END İngilizce.
+- Pokédex düğmeleri (INFO, AREA, CRY, A:INFO) ve yumurta grubu
+  "Undiscovered" İngilizce (grafik).
+- Eğitmen Kartı başlığı TRAINER CARD İngilizce (grafik).
+- Ad girme klavyesindeki UPPER / lower / OK gibi düğmeler İngilizce.
+- Eğitmen Kartı'ndaki rozet alınma tarihleri ay/gün/yıl sırasında.
+- Bina tabelaları ve haritadaki 3B yazılar taranmadı, İngilizce
+  kalmış olabilir.
+- C-Gear alındıktan sonraki alt ekran ve menüleri oyunda görülmedi
+  (C-Gear, Striaton Şehri'nden sonra veriliyor).
+- Wi-Fi, kablosuz bağlantı ve Entralink ekranları oyunda denenmedi.
+  Türkçe harfli bir adın karşı oyuncuda nasıl göründüğü bilinmiyor.
