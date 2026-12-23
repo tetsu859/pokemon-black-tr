@@ -28,8 +28,8 @@ Yama **yalnızca bu sürümde** çalışır. Japon, Fransız, Alman, İtalyan, �
 
 | Yama | İçerik | Yamalı ROM SHA-1 |
 |---|---|---|
-| `Pokemon Black TR v0.3.3.xdelta` | Tam Türkçe, hareket adları da Türkçe (Toslama, Kuyruk Sallama...) | `2127236a494d4df00a26bb6b0c807e4e2d4ab75f` |
-| `Pokemon Black TR v0.3.3 (hareket EN).xdelta` | Her şey Türkçe, yalnız hareket adları İngilizce (Tackle, Tail Whip...); internetteki rehberleri kullanmak isteyenler için | `9a4c8a20b865dc3f6ed18077116738a8b7c27e93` |
+| `Pokemon Black TR v0.3.3.xdelta` | Tam Türkçe, hareket adları da Türkçe (Toslama, Kuyruk Sallama...) | `4833cbd35bc89a56ab4cd40aca172ff89d997cb2` |
+| `Pokemon Black TR v0.3.3 (hareket EN).xdelta` | Her şey Türkçe, yalnız hareket adları İngilizce (Tackle, Tail Whip...); internetteki rehberleri kullanmak isteyenler için | `c3acb11b3f08a8d4e5c686cecd6049183777a2b8` |
 
 İkisinden birini seçin; ikisi aynı oyuna birlikte uygulanmaz.
 
@@ -93,7 +93,7 @@ Yama, ROM başlığındaki DSi özet tablolarıyla (imza) artık uyuşmuyor. Bun
 
 ## Bilinen eksikler
 
-- C-Gear alındıktan sonraki alt ekran ve menüleri oyunda görülmedi (C-Gear, Striaton Şehri'nden sonra veriliyor).
+- C-Gear'ın alt ekranındaki IR, ONLINE ve WIRELESS etiketleri İngilizce (grafik); C-Gear menüleri oyunda görülmedi.
 - Jenerik sonundaki THE END İngilizce.
 - Eğitmen Kartı'ndaki rozet alınma tarihleri ay/gün/yıl sırasında.
 - Bina tabelaları ve haritadaki 3B yazılar taranmadı, İngilizce kalmış olabilir.
@@ -101,7 +101,7 @@ Yama, ROM başlığındaki DSi özet tablolarıyla (imza) artık uyuşmuyor. Bun
 
 ## Test
 
-melonDS'te (DS modu) yeni oyunla: açılış, ad girme, başlangıç Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası, 2. Yol ve Striaton Şehri'ne kadar; menü, çanta, Pokémon özeti, Pokédex, PC, kayıt ekranları. Gerçek bir DSi'da TWiLight Menu++ ile SD karttan da açıldı ve çalıştı (v0.3.2 ile). v0.3.3'te yeni çizilen ekranlardan Kış, Pokédex, ad klavyesi ve Eğitmen Kartı görüldü; öbür üç mevsim görülmedi.
+melonDS'te (DS modu) yeni oyunla: açılış, ad girme, başlangıç Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası, 2. Yol ve Striaton Şehri'ne kadar; menü, çanta, Pokémon özeti, Pokédex, PC, kayıt ekranları. Gerçek bir DSi'da TWiLight Menu++ ile SD karttan da açıldı ve çalıştı (v0.3.2 ile). v0.3.3'te yeni çizilen ekranlardan Kış, Pokédex, ad klavyesi ve Eğitmen Kartı ve İlkbahar görüldü; Yaz ve Sonbahar görülmedi. Düzeltilen metinle ayrıca açılıştan Bianca savaşının sonuna kadar ve Striaton Şehri'nden 3. Yol'daki ilk eğitmen savaşına kadar bakıldı.
 
 Oyun içinde henüz görülmeyenler: Striaton Şehri'nden sonrası (Striaton Salonu ve sonraki bütün şehirler, ilk rozetten sonraki hikâye) ve C-Gear menüleri. Metin oradaki her konuşma için çevrildi ve denetlendi, ama ekranda taşma ya da kesilme olup olmadığı bilinmiyor. Bu bölümlerden gelen bildirimler özellikle değerli.
 
@@ -121,7 +121,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
-- **v0.3.3 beta** (23.12.2026): mevsim ekranı, Pokédex, ad klavyesi ve Eğitmen Kartı yazıları Türkçe
+- **v0.3.3 beta** (23.12.2026): mevsim ekranı, Pokédex, ad klavyesi ve Eğitmen Kartı yazıları Türkçe; yaklaşık 540 satırda metin düzeltmesi
 - **v0.3.2 beta** (18.12.2026): ilk açık sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.

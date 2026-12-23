@@ -45,8 +45,8 @@ Linux / macOS (xdelta3):
 xdelta3 -d -s "Pokemon - Black Version (USA, Europe) (NDSi Enhanced).nds" "Pokemon Black TR v0.3.3.xdelta" "Pokemon Black (TR).nds"
 
 Yamalı ROM'un SHA-1 değeri:
-Tam Türkçe:        2127236a494d4df00a26bb6b0c807e4e2d4ab75f
-Hareket adları EN: 9a4c8a20b865dc3f6ed18077116738a8b7c27e93
+Tam Türkçe:        4833cbd35bc89a56ab4cd40aca172ff89d997cb2
+Hareket adları EN: c3acb11b3f08a8d4e5c686cecd6049183777a2b8
 
 ------------------------------------------------------------
 GÜNCELLEME (v0.3.2'den v0.3.3'ye)
@@ -90,7 +90,8 @@ yalnız temiz (İngilizce) ROM'a uygulanır.
 ------------------------------------------------------------
 v0.3.3'TE NE DEĞİŞTİ
 ------------------------------------------------------------
-Yalnız resimlerdeki yazılar; metin v0.3.2 ile aynı.
+- Bütün metin baştan okundu, yaklaşık 540 satır düzeltildi (anlatım,
+  yazım, terim birliği).
 - Mevsim ekranı Türkçe: İlkbahar, Yaz, Sonbahar, Kış.
 - Pokédex düğmeleri (BİLGİ, BÖLGE, ÇIĞLIK, BİÇİM) ve
   "Keşfedilmedi" yazısı Türkçe.
@@ -140,7 +141,9 @@ Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası,
 Pokédex, PC, kayıt ekranları. v0.3.1 iki ROM'da ayrıca: parti
 ekranı, Pokédex, kayıt ekranı, 1. Yol'daki yakalama gösterisi.
 v0.3.3'te yeni çizilen ekranlardan Kış, Pokédex, ad klavyesi ve
-Eğitmen Kartı görüldü; öbür üç mevsim görülmedi.
+Eğitmen Kartı ve İlkbahar görüldü; Yaz ve Sonbahar görülmedi.
+Düzeltilen metinle ayrıca açılıştan Bianca savaşının sonuna kadar ve
+Striaton Şehri'nden 3. Yol'daki ilk eğitmen savaşına kadar bakıldı.
 
 Striaton Şehri'nden sonrası (Striaton Salonu ve sonraki bütün
 şehirler, ilk rozetten sonraki hikâye) oyunda görülmedi. Metin
@@ -155,7 +158,7 @@ BİLİNEN EKSİKLER
 - Eğitmen Kartı'ndaki rozet alınma tarihleri ay/gün/yıl sırasında.
 - Bina tabelaları ve haritadaki 3B yazılar taranmadı, İngilizce
   kalmış olabilir.
-- C-Gear alındıktan sonraki alt ekran ve menüleri oyunda görülmedi
-  (C-Gear, Striaton Şehri'nden sonra veriliyor).
+- C-Gear'ın alt ekranındaki IR, ONLINE ve WIRELESS etiketleri
+  İngilizce (grafik); C-Gear menüleri oyunda görülmedi.
 - Wi-Fi, kablosuz bağlantı ve Entralink ekranları oyunda denenmedi.
   Türkçe harfli bir adın karşı oyuncuda nasıl göründüğü bilinmiyor.

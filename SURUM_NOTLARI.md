@@ -6,10 +6,11 @@
 - Pokédex düğmeleri (BİLGİ, BÖLGE, ÇIĞLIK, BİÇİM) ve "Keşfedilmedi" yazısı Türkçe.
 - Ad girme klavyesinin düğmeleri Türkçe: BÜYÜK, küçük, Diğer, SİL, TAMAM.
 - Eğitmen Kartı'nın başlığı Türkçe.
+- Bütün metin baştan okundu, yaklaşık 540 satır düzeltildi (anlatım, yazım, terim birliği).
 
 **Gereken ROM:** Pokemon - Black Version (USA, Europe) (NDSi Enhanced), SHA-1 `26ad0b9967aa279c4a266ee69f52b9b2332399a5`
 
-**Yamalı ROM:** tam Türkçe SHA-1 `2127236a494d4df00a26bb6b0c807e4e2d4ab75f`, hareket adları EN SHA-1 `9a4c8a20b865dc3f6ed18077116738a8b7c27e93`
+**Yamalı ROM:** tam Türkçe SHA-1 `4833cbd35bc89a56ab4cd40aca172ff89d997cb2`, hareket adları EN SHA-1 `c3acb11b3f08a8d4e5c686cecd6049183777a2b8`
 
 **Yama dosyaları:** `patch/Pokemon Black TR v0.3.3.xdelta`, `patch/Pokemon Black TR v0.3.3 (hareket EN).xdelta`
 
