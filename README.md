@@ -2,7 +2,7 @@
 
 Nintendo DS oyunu **Pokémon Black Version** (ABD/Avrupa) için ticari olmayan, Türkçe hayran çevirisi.
 
-**Sürüm:** v0.3.2 beta, 18.12.2026
+**Sürüm:** v0.3.3 beta, 23.12.2026
 
 Bu depo **yalnızca yama dosyalarını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
@@ -28,8 +28,8 @@ Yama **yalnızca bu sürümde** çalışır. Japon, Fransız, Alman, İtalyan, �
 
 | Yama | İçerik | Yamalı ROM SHA-1 |
 |---|---|---|
-| `Pokemon Black TR v0.3.2.xdelta` | Tam Türkçe, hareket adları da Türkçe (Toslama, Kuyruk Sallama...) | `f833cc10ed60bcd39200d81b6d82f391625a2dd5` |
-| `Pokemon Black TR v0.3.2 (hareket EN).xdelta` | Her şey Türkçe, yalnız hareket adları İngilizce (Tackle, Tail Whip...); internetteki rehberleri kullanmak isteyenler için | `d47dbe85657757ffe7a4023038650eec401c9c08` |
+| `Pokemon Black TR v0.3.3.xdelta` | Tam Türkçe, hareket adları da Türkçe (Toslama, Kuyruk Sallama...) | `2127236a494d4df00a26bb6b0c807e4e2d4ab75f` |
+| `Pokemon Black TR v0.3.3 (hareket EN).xdelta` | Her şey Türkçe, yalnız hareket adları İngilizce (Tackle, Tail Whip...); internetteki rehberleri kullanmak isteyenler için | `9a4c8a20b865dc3f6ed18077116738a8b7c27e93` |
 
 İkisinden birini seçin; ikisi aynı oyuna birlikte uygulanmaz.
 
@@ -55,16 +55,16 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Pokemon - Black Version (USA, Europe) (NDSi Enhanced).nds" "Pokemon Black TR v0.3.2.xdelta" "Pokemon Black (TR).nds"
+xdelta3 -d -s "Pokemon - Black Version (USA, Europe) (NDSi Enhanced).nds" "Pokemon Black TR v0.3.3.xdelta" "Pokemon Black (TR).nds"
 ```
 
-### v0.3.1 test sürümünden güncelleme
-v0.3.1 test sürümünü kurduysanız küçük güncelleme yamasını o ROM'a uygulayabilirsiniz:
+### v0.3.2'den güncelleme
+v0.3.2'yi kurduysanız küçük güncelleme yamasını o ROM'a uygulayabilirsiniz:
 
-| Yama | Uygulandığı ROM (v0.3.1 SHA-1) |
+| Yama | Uygulandığı ROM (v0.3.2 SHA-1) |
 |---|---|
-| `Pokemon Black TR v0.3.1 - v0.3.2 (güncelleme).xdelta` | tam Türkçe v0.3.1 (`c9628cdec2e67ce040d2bd8c2639c6092cf5dcdd`) |
-| `Pokemon Black TR v0.3.1 - v0.3.2 (güncelleme, hareket EN).xdelta` | hareket EN v0.3.1 (`7ccff771560254ae5e34680b7fbcc7113e104e24`) |
+| `Pokemon Black TR v0.3.2 - v0.3.3 (güncelleme).xdelta` | tam Türkçe v0.3.2 (`f833cc10ed60bcd39200d81b6d82f391625a2dd5`) |
+| `Pokemon Black TR v0.3.2 - v0.3.3 (güncelleme, hareket EN).xdelta` | hareket EN v0.3.2 (`d47dbe85657757ffe7a4023038650eec401c9c08`) |
 
 Daha eski bir sürümünüz varsa ya da emin değilseniz temiz ROM'a tam yamayı uygulayın.
 
@@ -72,7 +72,7 @@ Daha eski bir sürümünüz varsa ya da emin değilseniz temiz ROM'a tam yamayı
 
 - Bütün konuşmalar, menüler, savaş yazıları, eşya, hareket ve yetenek adları ve açıklamaları, Pokédex açıklamaları, yer adları (27.431 metin girişinin hepsi)
 - Pokédex'te kilo ve boy metrik (kg, m); tarihler gün.ay.yıl
-- Yazılı grafikler: savaş düğmeleri (SAVAŞ!, ÇANTA, KAÇ, DEĞİŞ), tip ve durum rozetleri, özet sayfası başlıkları, başlık ekranında START'A BAS, C-Gear şeridi (ÇEVRİM İÇİ, KABLOSUZ), seviye simgesi (Sv.)
+- Yazılı grafikler: savaş düğmeleri (SAVAŞ!, ÇANTA, KAÇ, DEĞİŞ), tip ve durum rozetleri, özet sayfası başlıkları, başlık ekranında START'A BAS, C-Gear şeridi (ÇEVRİM İÇİ, KABLOSUZ), seviye simgesi (Sv.), mevsim ekranı, Pokédex düğmeleri, ad klavyesinin düğmeleri, Eğitmen Kartı başlığı
 - Yazı tiplerine Ğ ğ İ ı eklendi; ad girme klavyesinde Ç Ğ İ Ö Ş Ü ç ğ ı ö ş ü tuşları var
 
 Bilerek İngilizce bırakılanlar: Pokémon tür adları (Tepig, Snivy...), eğitmen kişi adları, "PKMN Trainer" sınıf etiketi, Xtransceiver.
@@ -84,7 +84,7 @@ Bilerek İngilizce bırakılanlar: Pokémon tür adları (Tepig, Snivy...), eği
 | melonDS | denendi, DS modu |
 | DeSmuME | denenmedi |
 | Flaş kart | denenmedi |
-| DSi | denendi, çalışıyor (v0.3.2): gerçek DSi, TWiLight Menu++ ile SD karttan |
+| DSi | denendi, çalışıyor (v0.3.2 ile): gerçek DSi, TWiLight Menu++ ile SD karttan |
 | 3DS | denenmedi |
 
 Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz demek değil, bizim denemediğimiz demektir; denediyseniz [Issues](../../issues) bölümünden bildirin. TWiLight Menu++'nın oyunu DS modunda mı DSi modunda mı açtığı bilinmiyor.
@@ -94,16 +94,14 @@ Yama, ROM başlığındaki DSi özet tablolarıyla (imza) artık uyuşmuyor. Bun
 ## Bilinen eksikler
 
 - C-Gear alındıktan sonraki alt ekran ve menüleri oyunda görülmedi (C-Gear, Striaton Şehri'nden sonra veriliyor).
-- Mevsim ekranı (Winter, Spring...) ve jenerik sonundaki THE END İngilizce.
-- Pokédex düğmeleri (INFO, AREA, CRY), yumurta grubu "Undiscovered" ve Eğitmen Kartı başlığı TRAINER CARD İngilizce (grafik).
-- Ad girme klavyesindeki UPPER, lower, OK gibi düğmeler İngilizce.
+- Jenerik sonundaki THE END İngilizce.
 - Eğitmen Kartı'ndaki rozet alınma tarihleri ay/gün/yıl sırasında.
 - Bina tabelaları ve haritadaki 3B yazılar taranmadı, İngilizce kalmış olabilir.
 - Wi-Fi, kablosuz bağlantı ve Entralink ekranları oyunda denenmedi. Türkçe harfli bir adın karşı oyuncuda nasıl göründüğü bilinmiyor.
 
 ## Test
 
-melonDS'te (DS modu) yeni oyunla: açılış, ad girme, başlangıç Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası, 2. Yol ve Striaton Şehri'ne kadar; menü, çanta, Pokémon özeti, Pokédex, PC, kayıt ekranları. Gerçek bir DSi'da TWiLight Menu++ ile SD karttan da açıldı ve çalıştı.
+melonDS'te (DS modu) yeni oyunla: açılış, ad girme, başlangıç Pokémonu, Bianca ve Cheren savaşları, 1. Yol, Accumula Kasabası, 2. Yol ve Striaton Şehri'ne kadar; menü, çanta, Pokémon özeti, Pokédex, PC, kayıt ekranları. Gerçek bir DSi'da TWiLight Menu++ ile SD karttan da açıldı ve çalıştı (v0.3.2 ile). v0.3.3'te yeni çizilen ekranlardan Kış, Pokédex, ad klavyesi ve Eğitmen Kartı görüldü; öbür üç mevsim görülmedi.
 
 Oyun içinde henüz görülmeyenler: Striaton Şehri'nden sonrası (Striaton Salonu ve sonraki bütün şehirler, ilk rozetten sonraki hikâye) ve C-Gear menüleri. Metin oradaki her konuşma için çevrildi ve denetlendi, ama ekranda taşma ya da kesilme olup olmadığı bilinmiyor. Bu bölümlerden gelen bildirimler özellikle değerli.
 
@@ -123,6 +121,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v0.3.3 beta** (23.12.2026): mevsim ekranı, Pokédex, ad klavyesi ve Eğitmen Kartı yazıları Türkçe
 - **v0.3.2 beta** (18.12.2026): ilk açık sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
@@ -138,8 +137,8 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Oyun | Sürüm | Depo |
 |---|---|---|
 | Trace Memory | v1.0 | [trace-memory-tr](https://github.com/tetsu859/trace-memory-tr) |
-| Professor Layton and the Curious Village | v1.0 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
-| Tomodachi Collection | v1.0 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
+| Professor Layton and the Curious Village | v1.1 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
+| Tomodachi Collection | v1.1 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
 | Chrono Trigger | v0.9 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
-| Pokémon Black | v0.3.2 (beta) | [pokemon-black-tr](https://github.com/tetsu859/pokemon-black-tr) |
+| Pokémon Black | v0.3.3 (beta) | [pokemon-black-tr](https://github.com/tetsu859/pokemon-black-tr) |

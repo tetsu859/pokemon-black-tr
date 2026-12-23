@@ -1,6 +1,6 @@
 name: Hata bildir
 description: "Yazım hatası, taşan ya da kesilen satır, çevrilmemiş yer ya da donma"
-title: "[v0.3.2] "
+title: "[v0.3.3] "
 body:
   - type: markdown
     attributes:
@@ -12,6 +12,8 @@ body:
       label: "Yama sürümü"
       description: "Hangi sürümü kurdunuz?"
       options:
+        - "v0.3.3 (tam Türkçe)"
+        - "v0.3.3 (hareket adları EN)"
         - "v0.3.2 (tam Türkçe)"
         - "v0.3.2 (hareket adları EN)"
     validations:
