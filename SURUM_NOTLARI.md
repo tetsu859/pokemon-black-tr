@@ -1,5 +1,26 @@
 # Pokémon Black Türkçe Yama: sürüm notları
 
+## v1.0 (28.12.2026)
+
+- Savaşta uzun Pokémon ve hareket adlarıyla kutudan taşan yazılar düzeltildi. İkinci satırı beklemeden kayıp giden iletiler artık tam okunuyor.
+- Evrim taşı kullanırken Pokémonların yanında yanlış yazan ÖĞRENİR! / ÖĞRENEMEZ! yerine OLUR! / OLMAZ! çıkıyor.
+- Müzikal binasının neon tabelası, C-Gear'ın KIZILÖTESİ, ÇEVRİM İÇİ ve KABLOSUZ yazıları Türkçe.
+- Jenerik artık THE END yerine SON ile bitiyor.
+- Eğitmen Kartı'ndaki rozet tarihleri gün.ay.yıl.
+- Eşya, hareket, Pokédex ve menü yazılarında yaklaşık 470 satır daha doğal Türkçeyle yazıldı.
+
+**Bilinen eksikler:** İkinci bir DS ya da internet isteyen ekranlar (takas, kablosuz savaş, Poké Transfer mini oyunu) denenmedi. Hikâye bölümlere atlanarak görüldü, tek oturumda baştan sona yürünerek oynanmadı. v1.0 gerçek konsolda denenmedi. Tam liste `OKUBENI.txt` dosyasında.
+
+**Gereken ROM:** Pokemon - Black Version (USA, Europe) (NDSi Enhanced), SHA-1 `26ad0b9967aa279c4a266ee69f52b9b2332399a5`
+
+**Yamalı ROM:** tam Türkçe SHA-1 `0bce4f12f334725fe181512e9e568490bbb831c5`, hareket adları EN SHA-1 `066e3fe7653189d217da10145f66d72ce9e62c2d`
+
+**Yama dosyaları:** `patch/Pokemon Black TR v1.0.xdelta`, `patch/Pokemon Black TR v1.0 (hareket EN).xdelta`
+
+**v0.3.3'ten güncelleme:** `patch/Pokemon Black TR v0.3.3 - v1.0 (güncelleme).xdelta`, `patch/Pokemon Black TR v0.3.3 - v1.0 (güncelleme, hareket EN).xdelta`. Oyun kaydın (.sav) yeni sürümde de çalışır; emülatörün anlık kayıtları (save state) çalışmaz.
+
+**Tarayıcıda yamala:** https://tetsu859.com/pokemon-black/
+
 ## v0.3.3 beta (23.12.2026)
 
 - Mevsim ekranı Türkçe: İlkbahar, Yaz, Sonbahar, Kış.
